@@ -44,6 +44,42 @@
 				<screenshot>fanart.jpg</screenshot>
 		</assets>
 	</extension>
+</addon><addon id="repository.adel" name="Adel Repository" version="1.0.1" provider-name="Adel">
+    <extension point="xbmc.addon.repository" name="Adel Repository">
+        <dir minversion="19.0.0">
+            <info compressed="false">https://raw.githubusercontent.com/adel1406yahoo/plugin.video.localnzb/main/repo/zips/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/adel1406yahoo/plugin.video.localnzb/main/repo/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://raw.githubusercontent.com/adel1406yahoo/plugin.video.localnzb/main/repo/zips/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Official Kodi Repository by Adel</summary>
+        <summary lang="ar_SA">مستودع عادل الرسمي لإضافات كودي</summary>
+        <description lang="en_GB">Official Kodi add-on repository by Adel featuring Local NZB Streaming and automatic updates.</description>
+        <description lang="ar_SA">المستودع الرسمي لعادل لتحميل وتحديث إضافة Local NZB Streaming تلقائياً على كودي.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon><addon id="repository.akmsubtitles" name="AKM Subtitles Repository" version="2.0.2" provider-name="AKM Schneider">
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <info compressed="false">https://akm-schneider.github.io/a4kSubtitles_MS/packages/addons.xml</info>
+            <checksum>https://raw.githubusercontent.com/AKM-SCHNEIDER/a4kSubtitles_MS/main/packages/addons.xml.md5</checksum>
+            <datadir zip="true">https://akm-schneider.github.io/a4kSubtitles_MS/packages/</datadir>
+            <hashes>false</hashes>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">AKM Subtitles add-on repository</summary>
+        <description lang="en">Official repository for the AKM Subtitles Kodi add-on.</description>
+        <platform>all</platform>
+        <license>MIT License</license>
+        <website>https://github.com/AKM-SCHNEIDER/a4kSubtitles_MS</website>
+        <source>https://github.com/AKM-SCHNEIDER/a4kSubtitles_MS</source>
+    </extension>
 </addon><addon id="repository.castagnait" name="CastagnaIT Repository" version="2.0.1" provider-name="castagnait">
 	<extension point="xbmc.addon.repository" name="CastagnaIT Repository">
 		<dir minversion="19.0.0">
